@@ -1,0 +1,21 @@
+.loader {
+              width: 28px;
+              height: 28px;
+              border: 3px solid #fff;
+              border-bottom-color: #918bda;
+              border-radius: 50%;
+              display: inline-block;
+              box-sizing: border-box;
+              animation: rotation 1s linear infinite;
+          }
+.ck-restricted-editing_mode_standard {
+              height: 15.5rem !important;
+          }
+          textarea {
+            color: #0c243f;
+            background-color: #ffffff;
+            background-clip: padding-box;
+            border: 1px solid #cfcfcf;
+            border-radius: 5px;
+            padding: 10px;
+          }

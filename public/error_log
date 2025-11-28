@@ -1,0 +1,2 @@
+[29-Apr-2024 10:15:56 UTC] 
+[03-May-2024 11:08:14 UTC] PHP Fatal error:  Cannot use isset() on the result of an expression (you can use "null !== expression" instead) in /home/futurifyai/public_html/app/Views/front-end/header.php on line 225

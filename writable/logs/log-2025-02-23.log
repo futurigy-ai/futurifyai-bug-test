@@ -1,0 +1,10 @@
+CRITICAL - 2025-02-23 07:11:03 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "25-02-10_63b71ab45a93215f685e6f8b_63a4e1ac3088267b16084ec4_Screenshot (61).png"
+[Method: GET, Route: public/uploads/25-02-10_63b71ab45a93215f685e6f8b_63a4e1ac3088267b16084ec4_Screenshot%20%2861%29.png]
+in SYSTEMPATH/Router/Router.php on line 736.
+ 1 SYSTEMPATH/Router/Router.php(203): CodeIgniter\Router\Router->checkDisallowedChars('public/uploads/25-02-10_63b71ab45a93215f685e6f8b_63a4e1ac3088267b16084ec4_Screenshot (61).png')
+ 2 SYSTEMPATH/CodeIgniter.php(834): CodeIgniter\Router\Router->handle('public/uploads/25-02-10_63b71ab45a93215f685e6f8b_63a4e1ac3088267b16084ec4_Screenshot (61).png')
+ 3 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(312): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
